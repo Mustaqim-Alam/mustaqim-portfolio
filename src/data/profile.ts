@@ -3,9 +3,9 @@
 
 // ─── EDIT THESE FIRST ─────────────────────────────────────────────
 export const links = {
-  // TODO: the address the site is published at (your Vercel URL or own
-  // domain). Used for the link preview image, search engines and the sitemap.
-  site: "https://mustaqim-alam.vercel.app",
+  // The address the site is published at. Used for the link preview
+  // image, search engines and the sitemap. Change it if you add a domain.
+  site: "https://mustaqim-portfolio.vercel.app",
   email: "mustaqimalam85@gmail.com",
   github: "https://github.com/Mustaqim-Alam",
   linkedin: "https://www.linkedin.com/in/md-mustaqim-alam",
