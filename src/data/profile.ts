@@ -97,7 +97,7 @@ export const experience: Job[] = [
       "Built internal MERN web applications supporting daily operations for 50+ team members across departments.",
       "Designed REST APIs in Node.js and Express with JWT authentication and role-based access control for 5+ user roles.",
       "Cut API response times by up to 40% by optimising MongoDB queries with indexes and aggregation pipelines.",
-      "Owned backend architecture decisions for 2.5+ internal tools, keeping them scalable and maintainable.",
+      "Owned backend architecture decisions for 3+ internal tools, keeping them scalable and maintainable.",
     ],
   },
   {
