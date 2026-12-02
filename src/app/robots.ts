@@ -1,0 +1,12 @@
+import type { MetadataRoute } from "next";
+import { links } from "@/data/profile";
+
+// Built once into /robots.txt (the site is a static export).
+export const dynamic = "force-static";
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: { userAgent: "*", allow: "/" },
+    sitemap: `${links.site}/sitemap.xml`,
+  };
+}
