@@ -119,7 +119,7 @@ export default function Home() {
 
               <p className="reveal mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 font-display text-xl font-medium sm:text-2xl" style={step(5)}>
                 {profile.role}
-                <span aria-hidden="true" className="h-5 w-px bg-line" />
+                <span aria-hidden="true" className="hidden h-5 w-px bg-line sm:block" />
                 <span className="inline-flex items-center gap-1.5 font-sans text-base font-normal text-muted">
                   <svg aria-hidden="true" viewBox="0 0 24 24" className="size-4 text-accent-text" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z" />
@@ -136,7 +136,7 @@ export default function Home() {
               <div className="reveal mt-8 flex flex-wrap items-center gap-3" style={step(7)}>
                 <a
                   href={`mailto:${links.email}`}
-                  className="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 font-medium text-accent-ink transition-opacity hover:opacity-90"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent px-6 py-3 font-medium text-accent-ink transition-opacity hover:opacity-90 sm:w-auto"
                 >
                   Email me
                   <svg aria-hidden="true" viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -146,7 +146,7 @@ export default function Home() {
                 <a
                   href={links.resume}
                   download={links.resumeFileName}
-                  className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-6 py-3 font-medium transition-colors hover:border-accent hover:text-accent-text"
+                  className="inline-flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-line bg-surface px-6 py-3 font-medium transition-colors hover:border-accent hover:text-accent-text sm:flex-none"
                 >
                   Download CV
                   <svg aria-hidden="true" viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -186,13 +186,13 @@ export default function Home() {
                 className={`flex flex-col gap-1 py-5 pr-4 lg:px-6 lg:first:pl-0 ${i % 2 === 1 ? "pl-4 border-l border-line" : ""} ${i > 1 ? "border-t border-line lg:border-t-0" : ""} ${i === 2 ? "lg:border-l lg:pl-6" : ""}`}
               >
                 <dt className="order-last text-sm text-muted">{h.label}</dt>
-                <dd className="font-display text-2xl font-semibold tracking-tight sm:text-3xl">{h.value}</dd>
+                <dd className="font-display text-xl font-semibold tracking-tight min-[380px]:text-2xl sm:text-3xl">{h.value}</dd>
               </div>
             ))}
             <div className="flex flex-col gap-1 border-l border-t border-line py-5 pl-4 lg:border-t-0 lg:px-6">
               <dt className="order-last text-sm text-muted">{profile.relocationShort}</dt>
-              <dd className="inline-flex items-center gap-2 font-display text-2xl font-semibold tracking-tight sm:text-3xl">
-                <svg aria-hidden="true" viewBox="0 0 24 24" className="size-6 text-accent-text" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+              <dd className="inline-flex items-center gap-1.5 font-display text-xl font-semibold tracking-tight min-[380px]:text-2xl sm:gap-2 sm:text-3xl">
+                <svg aria-hidden="true" viewBox="0 0 24 24" className="size-5 shrink-0 text-accent-text sm:size-6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                   <circle cx="12" cy="12" r="9" />
                   <path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z" />
                 </svg>
